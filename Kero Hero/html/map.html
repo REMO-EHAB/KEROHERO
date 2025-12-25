@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نقاط الطوارئ – Emergency Points</title>
+    <link rel="stylesheet" href="../css/map.css">
+</head>
+<body>
+    <header class="main-navbar">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="../index.html">🏠 الرئيسية</a></li>
+                <li><a href="academy.html">الأكاديمية</a></li>
+                <li><a href="map.html">خريطة المدينة</a></li>
+                <li><a href="education.html">التوعية والتعليم</a></li>
+                <li><a href="quiz.html">اختبر امانك</a></li>
+                <li><a href="about.html">عن البطل</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="emergency-points">
+        <h2>نقاط الطوارئ في المدينة</h2>
+        <p>اختر الخدمة، ثم المحافظة، ثم المكان لمعرفة موقعه على Google Maps!</p>
+
+        <div class="category-buttons">
+            <button class="category-btn" data-category="police">الشرطة 🚓</button>
+            <button class="category-btn" data-category="ambulance">الإسعاف 🚑</button>
+            <button class="category-btn" data-category="fire">الطوارئ 🔥</button>
+        </div>
+
+        <div class="province-container" style="display:none;">
+            <h3>اختر المحافظة:</h3>
+            <ul id="province-list"></ul>
+        </div>
+
+        <div class="location-container" style="display:none;">
+            <h3>اختر المكان:</h3>
+            <ul id="location-list"></ul>
+        </div>
+    </section>
+
+    <script src="../js/map.js"></script>
+</body>
+</html>

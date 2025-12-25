@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية تدريب الأبطال – Hero Academy</title>
+
+    <link rel="stylesheet" href="../css/academy.css">
+</head>
+
+<body>
+    <header class="main-navbar">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="home.html">🏠 الرئيسية</a></li>
+                <li><a href="academy.html">الأكاديمية</a></li>
+                <li><a href="map.html">خريطة المدينة</a></li>
+                <li><a href="education.html">التوعية والتعليم</a></li>
+                <li><a href="quiz.html">اختبر امانك</a></li>
+                <li><a href="about.html">عن البطل</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+
+<section id="hero-academy">
+
+    <!-- ================================
+         1) العنوان الرئيسي
+    ================================= -->
+    <header class="academy-header">
+        <h2>أكاديمية تدريب الأبطال – Hero Academy</h2>
+        <p>تعلم نصائح الطوارئ، وكن بطل ينقذ نفسه واللي حواليه!</p>
+    </header>
+
+
+    <!-- ================================
+         2) قسم: نصائح الطوارئ الأساسية
+    ================================= -->
+    <div class="tips-section">
+        <h3>نصائح الطوارئ الأساسية</h3>
+
+        <div class="tip-card">
+            <h4>🔥 حريق في المنزل</h4>
+            <button class="show-tip">اعرف ماذا تفعل</button>
+
+            <div class="tip-content" style="display:none;">
+                <p>✔ ابتعد عن النار فورًا</p>
+                <p>✔ اخرج إلى مكان آمن</p>
+                <p>✔ اتصل فورًا بـ <strong>180</strong></p>
+                <p>✔ كلم بوضوح ووصف عنوانك بدقة</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <h4>⚡ صدمة كهربائية</h4>
+            <button class="show-tip">اعرف ماذا تفعل</button>
+
+            <div class="tip-content" style="display:none;">
+                <p>✔ لا تلمس الشخص بيدك</p>
+                <p>✔ افصل الكهرباء أولاً</p>
+                <p>✔ اتصل بـ <strong>123</strong></p>
+                <p>✔ اتكلم بصوت واضح ووصف مكانك</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <h4>💨 رائحة غاز</h4>
+            <button class="show-tip">اعرف ماذا تفعل</button>
+
+            <div class="tip-content" style="display:none;">
+                <p>✔ افتح الشبابيك فورًا</p>
+                <p>✔ اقفل المصدر لو آمن</p>
+                <p>✔ لا تشعل نار أبدًا</p>
+                <p>✔ اتصل بالطوارئ: <strong>129</strong></p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- ================================
+         3) قسم: عند الاتصال بالطوارئ
+    ================================= -->
+    <div class="call-guides">
+        <h3>📞 كيف تتصرف عندما تتصل بالطوارئ؟</h3>
+
+        <ul>
+            <li>✔ اتكلم بصوت واضح</li>
+            <li>✔ قول اسمك وعمرك</li>
+            <li>✔ وصف العنوان بالتفصيل</li>
+            <li>✔ قول نوع المشكلة (حريق - غاز - كهرباء - إصابة)</li>
+            <li>✔ ما تقفلش الخط إلا لما يقولك المسؤول</li>
+        </ul>
+    </div>
+
+
+
+    <!-- ================================
+         4) قسم: مواقف تدريبية بسيطة
+    ================================= -->
+    <div class="mini-scenarios">
+        <h3>🦸 اختبر نفسك – ماذا تفعل؟</h3>
+
+        <div class="scenario">
+            <p>🔥 شوفت دخان خارج من مطبخ؟</p>
+            <button class="answer-btn">اعرض الإجابة</button>
+            <p class="scenario-answer" style="display:none;">
+                اخرج فورًا لمكان آمن واتصل بـ 180.
+            </p>
+        </div>
+
+        <div class="scenario">
+            <p>💧 صديقك اتزحلق ووقع جامد؟</p>
+            <button class="answer-btn">اعرض الإجابة</button>
+            <p class="scenario-answer" style="display:none;">
+                ما تحركوش… اتصل بالإسعاف 123 واطلب مساعدة.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="../js/academy.js"></script>
+
+</body>
+</html>

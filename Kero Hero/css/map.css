@@ -1,0 +1,120 @@
+/* Navbar ثابت أعلى الصفحة */
+/* ====== Body العام ====== */
+/* Navbar ثابت أعلى الصفحة */
+.main-navbar,
+.main-navbar * {
+    font-family: 'Poppins', 'Cairo', sans-serif !important;
+}
+
+/* ====== Navbar نفس شكل الكود الأول ====== */
+.main-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #0d1b2a;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    padding: 12px 0;
+    direction: rtl;
+}
+
+/* قائمة الروابط */
+.main-navbar ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* الروابط */
+.main-navbar ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 6px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+.main-navbar ul li a:hover {
+    color: #32ff7e;
+    text-shadow: 0 0 8px #32ff7e;
+    background-color: rgba(50, 255, 126, 0.1);
+}
+
+/* للتاكد أن المحتوى لا يختفي تحت Navbar */
+body {
+    padding-top: 60px;
+    /* ارتفاع الـ Navbar */
+}
+
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0d1b2a;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    color: #32ff7e;
+    margin-bottom: 10px;
+}
+
+.category-buttons {
+    margin: 20px 0;
+    
+}
+
+.category-btn {
+    font-family: 'Poppins', 'Cairo', sans-serif !important;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.category-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #32ff7e;
+}
+
+#emergency-points ul{
+    list-style: none;
+    padding: 0;
+    max-width: 300px;
+    margin: 10px auto;
+}
+
+#emergency-points li {
+    padding: 10px;
+    margin: 5px 0;
+    background: rgba(50, 255, 126, 0.2);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#emergency-points li:hover {
+    transform: scale(1.05);
+    background: rgba(50, 255, 126, 0.4);
+}
+
+.point-details {
+    margin-top: 20px;
+    background: rgba(50, 255, 126, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+}

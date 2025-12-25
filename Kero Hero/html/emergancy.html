@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمات الطوارئ – Emergency Services</title>
+    <!-- CSS الخارجي -->
+    <link rel="stylesheet" href="../css/emergancy.css">
+    <!-- خطوط -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-navbar">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="../index.html">🏠 الرئيسية</a></li>
+                <li><a href="academy.html">الأكاديمية</a></li>
+                <li><a href="map.html">خريطة المدينة</a></li>
+                <li><a href="education.html">التوعية والتعليم</a></li>
+                <li><a href="quiz.html">اختبر امانك</a></li>
+                <li><a href="about.html">عن البطل</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="emergency-services">
+        <!-- عنوان البوابة -->
+        <div class="portal-header">
+            <h2>🚨 مهمة عاجلة – Emergency Services</h2>
+            <p>اختر نوع الطوارئ وسيظهر لك الإجراء الصحيح بسرعة!</p>
+        </div>
+    
+        <!-- قائمة الطوارئ -->
+        <div class="emergency-list">
+            <div class="emergency-item fire" data-service="fire">
+                <div class="icon">🔥</div>
+                <span>حريق</span>
+            </div>
+            <div class="emergency-item ambulance" data-service="ambulance">
+                <div class="icon">🚑</div>
+                <span>إسعاف</span>
+            </div>
+            <div class="emergency-item police" data-service="police">
+                <div class="icon">🚓</div>
+                <span>شرطة</span>
+            </div>
+            <div class="emergency-item general" data-service="general">
+                <div class="icon">⚠️</div>
+                <span>مشاكل عامة</span>
+            </div>
+        </div>
+    
+        <!-- عرض التعليمات الفورية -->
+        <div class="emergency-instructions" style="display: none;">
+            <h3 id="instruction-title">إجراء السلامة</h3>
+            <div class="instruction-image">
+                <img id="service-image" src="../asessts/Img/(2).jpeg" alt="إجراءات الطوارئ" height="700">
+            </div>
+            <p id="instruction-text">التعليمات ستظهر هنا عند اختيار خدمة الطوارئ</p>
+            <button class="call-service" id="call-button">اتصل الآن</button>
+        </div>
+    
+        <!-- محاكي الطوارئ -->
+        <div class="emergency-simulator">
+            <h3>تجربة طارئة – Emergency Simulator</h3>
+            <p id="sim-question">إذا اكتشفت حريقاً في المطبخ، ما هو أول إجراء يجب اتخاذه؟</p>
+            <div class="simulator-options" id="sim-options">
+                <button class="option correct">إخلاء المكان وإطفاء التيار الكهربائي</button>
+                <button class="option wrong">محاولة إطفاء الحريق بنفسك</button>
+            </div>
+            <div class="badge-feedback" id="sim-feedback" style="display: none;">
+                <div class="badge">🎖️ بطل السلامة</div>
+                <p>إجابة صحيحة!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- JS الخارجي -->
+    <script src="../js/emergancy.js"></script>
+</body>
+</html>

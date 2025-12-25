@@ -1,0 +1,327 @@
+/* ===========================
+   Fonts & Base Styles
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600&family=Roboto:wght@300;400;500&display=swap');
+
+/* Navbar ثابت أعلى الصفحة */
+.main-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #0d1b2a;
+    /* خلفية داكنة */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    padding: 12px 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* قائمة الروابط */
+.main-navbar ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* الروابط */
+.main-navbar ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+/* Hover effect */
+.main-navbar ul li a:hover {
+    color: #32ff7e;
+    text-shadow: 0 0 8px #32ff7e;
+    background-color: rgba(50, 255, 126, 0.1);
+}
+
+/* للتاكد أن المحتوى لا يختفي تحت Navbar */
+body {
+    padding-top: 60px;
+    /* ارتفاع الـ Navbar */
+}
+
+/* Responsive: شاشات صغيرة */
+@media (max-width: 768px) {
+    .main-navbar ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #01012e, #240019);
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* ===========================
+   Main Container
+=========================== */
+#emergency-services {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #0d1b2a, #1b263b);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(50, 255, 126, 0.1);
+}
+
+/* ===========================
+   Header Section
+=========================== */
+.portal-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.portal-header h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #ffffff;
+    text-shadow: 0 0 10px #32ff7e, 0 0 20px #32ff7e;
+    margin-bottom: 10px;
+}
+
+.portal-header p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ===========================
+   Emergency List Cards
+=========================== */
+.emergency-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.emergency-item {
+    position: relative;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #fff;
+    font-weight: 600;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.emergency-item .icon {
+    font-size: 3rem;
+    margin-bottom: 12px;
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+}
+
+/* Colors for services */
+.emergency-item.fire {
+    background: #ff4d6d;
+    box-shadow: 0 0 15px rgba(255, 77, 109, 0.5);
+}
+
+.emergency-item.ambulance {
+    background: #ffb400;
+    box-shadow: 0 0 15px rgba(255, 180, 0, 0.5);
+}
+
+.emergency-item.police {
+    background: #00d4ff;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.5);
+}
+
+.emergency-item.general {
+    background: #32ff7e;
+    box-shadow: 0 0 15px rgba(50, 255, 126, 0.5);
+}
+
+/* Hover effect */
+.emergency-item:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px currentColor;
+}
+
+/* ===========================
+   Emergency Instructions
+=========================== */
+.emergency-instructions {
+    display: none;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 40px;
+    border: 1px solid rgba(50, 255, 126, 0.3);
+    box-shadow: 0 0 20px rgba(50, 255, 126, 0.2);
+    text-align: center;
+}
+
+.emergency-instructions h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.6rem;
+    color: #32ff7e;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px rgba(50, 255, 126, 0.5);
+}
+
+.instruction-image img {
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    margin-bottom: 15px;
+}
+
+.emergency-instructions p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.call-service {
+    padding: 12px 25px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #32ff7e, #00d4ff);
+    color: #0d1b2a;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(50, 255, 126, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.call-service:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(50, 255, 126, 0.8);
+}
+
+/* ===========================
+   Emergency Simulator
+=========================== */
+.emergency-simulator {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+}
+
+.emergency-simulator h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: #00d4ff;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.emergency-simulator p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.simulator-options {
+    display: grid;
+    gap: 12px;
+}
+
+.option {
+    padding: 12px 18px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    /* خط واضح وجيد للقراءة */
+    font-size: 1rem;
+    /* حجم مناسب */
+    font-weight: 600;
+    /* لزيادة وضوح النص */
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    /* ظل خفيف للنص */
+    transition: all 0.3s ease;
+    color: #ffffff;
+    /* اللون الافتراضي للنص */
+    background: rgba(0, 0, 0, 0.2);
+    /* خلفية شفافة قليلًا لتبرز النص */
+}
+
+.option.correct {
+    background: rgba(50, 255, 126, 0.2);
+    color: #32ff7e;
+    border: 2px solid #32ff7e;
+}
+
+.option.wrong {
+    background: rgba(255, 77, 109, 0.2);
+    color: #ff4d6d;
+    border: 2px solid #ff4d6d;
+}
+
+.option:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+
+/* Badge Feedback */
+.badge-feedback {
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: none;
+}
+
+.badge-feedback .badge {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+@media (max-width: 768px) {
+    .emergency-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .instruction-image img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .emergency-list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .instruction-image img {
+        height: 160px;
+    }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التوعية والتعليم – Safety Tips & Micro-Stories</title>
+    <link rel="stylesheet" href="../css/education.css">
+</head>
+<body>
+    <header class="main-navbar">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="../index.html">🏠 الرئيسية</a></li>
+                <li><a href="academy.html">الأكاديمية</a></li>
+                <li><a href="map.html">خريطة المدينة</a></li>
+                <li><a href="education.html">التوعية والتعليم</a></li>
+                <li><a href="quiz.html">اختبر امانك</a></li>
+                <li><a href="about.html">عن البطل</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="safety-tips">
+        <!-- 2️⃣ العنوان والوصف -->
+        <header class="tips-header">
+            <h2>التوعية والتعليم – Safety Tips & Micro-Stories</h2>
+            <p>تعلم إجراءات السلامة بطريقة ممتعة وتفاعلية مع القصص والفيديوهات!</p>
+        </header>
+
+        <!-- 3️⃣ القصص المصورة / الفيديوهات -->
+        <div class="stories-container">
+            <div class="story-card">
+                <img src="../asessts/Img/fire(1).jpg" alt="قصة 1">
+                <h3>النار في المطبخ</h3>
+                <p>تعلم كيف تتصرف عند اندلاع حريق في المطبخ بأمان.</p>
+            </div>
+            <div class="story-card">
+                <video src="../asessts/vidoe/الإسعافات الأولية في الكسور.mp4" controls></video>
+                <h3>إسعاف المصابين</h3>
+                <p>خطوات تقديم الإسعافات الأولية بشكل صحيح وسريع.</p>
+            </div>
+            <div class="story-card">
+                <img src="../asessts/Img/street.jpg" alt="قصة 3">
+                <h3>سلامة الطريق</h3>
+                <p>تعلم القواعد الأساسية للسلامة أثناء عبور الشارع.</p>
+            </div>
+        </div>
+
+        <!-- 4️⃣ الاختبار القصير – Quiz -->
+        <div class="quiz-container">
+            <h3>اختبر معلوماتك</h3>
+            
+            <div class="quiz-question" data-correct="1">
+                <p>ماذا يجب أن تفعل أولاً عند رؤية حريق في المطبخ؟</p>
+                <ul class="quiz-options">
+                    <li>استمر في الطهي</li>
+                    <li>اغلق مصدر النار فورًا واطلب المساعدة</li>
+                    <li>جرّب إطفاء النار بنفسك بدون حماية</li>
+                </ul>
+                <div class="quiz-feedback" style="display:none;"></div>
+            </div>
+
+            <div class="quiz-question" data-correct="0">
+                <p>ما هي أول خطوة عند العثور على شخص مصاب على الأرض؟</p>
+                <ul class="quiz-options">
+                    <li>ضعه في مكان آمن واطلب الإسعاف</li>
+                    <li>انقله فوراً إلى السيارة</li>
+                    <li>تجاهل الأمر</li>
+                </ul>
+                <div class="quiz-feedback" style="display:none;"></div>
+            </div>
+
+            <button id="submit-quiz">اعرض النتيجة</button>
+            <div id="quiz-result" style="display:none;"></div>
+        </div>
+    </section>
+
+    <script src="../js/education.js"></script>
+</body>
+</html>
